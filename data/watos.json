@@ -1,91 +1,115 @@
 {
-  "checkedAt": "2026-11-28T23:55:49.032Z",
+  "checkedAt": "2026-11-29T06:31:27.621Z",
   "boards": {
     "mitto": {
       "live": [
         {
           "board": "mitto",
           "boardName": "미또게",
+          "category": "etc",
+          "id": "875477",
+          "title": "🌠구글스폰🌠 유영진 vs 장윤철 : 29일 : 20시30분 BO.7",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/875477",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/875477/?s_wato=Y",
+          "tab": "live",
+          "tabName": "진행중",
+          "statusText": "4시간 58분 남음"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "star",
+          "id": "875466",
+          "title": "[🟢진행중/와토/진행] 🏆스타 잭팟컵🏆뉴캣슬 (-2.5) vs 신세계 :: 29일 :: 16시 BO.9",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/875466",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/875466/?s_wato=Y",
+          "tab": "live",
+          "tabName": "진행중",
+          "statusText": "진행중"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
           "category": "football",
           "id": "875161",
-          "title": "[🚥대기/와토/19시간 남음] 🌍리그1🌍리옹 (-0.5) vs AS모나코 :: 30일 :: 04시45분",
+          "title": "[🟢진행중/와토/13시간 남음] 🌍리그1🌍리옹 (-0.5) vs AS모나코 :: 30일 :: 04시45분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875161",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875161/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "19시간 49분 남음"
+          "statusText": "13시간 13분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "football",
           "id": "875160",
-          "title": "[🚥대기/와토/19시간 남음] 🌍세리아A🌍코모 (-0.5) vs 유벤투스 :: 30일 :: 04시45분",
+          "title": "[🟢진행중/와토/13시간 남음] 🌍세리아A🌍코모 (-0.5) vs 유벤투스 :: 30일 :: 04시45분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875160",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875160/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "19시간 49분 남음"
+          "statusText": "13시간 13분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "875159",
-          "title": "[🚥대기/와토/18시간 남음] 🌍분데스🌍도르트문트 (-0.5) vs 레버쿠젠 :: 30일 :: 03시30분",
+          "title": "[🟢진행중/와토/11시간 남음] 🌍분데스🌍도르트문트 (-0.5) vs 레버쿠젠 :: 30일 :: 03시30분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875159",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875159/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "18시간 34분 남음"
+          "statusText": "11시간 58분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "football",
           "id": "875158",
-          "title": "[🚥대기/와토/16시간 남음] 🌍EPL🌍아스날 (-0.5) vs 맨시티 :: 30일 :: 01시30분",
+          "title": "[🟢진행중/와토/9시간 남음] 🌍EPL🌍아스날 (-0.5) vs 맨시티 :: 30일 :: 01시30분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875158",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875158/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "16시간 34분 남음"
+          "statusText": "9시간 58분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "football",
           "id": "875157",
-          "title": "[🚥대기/와토/15시간 남음] 🌍라리가🌍데포르티보 (+2.5) vs 바르셀로나 :: 30일 :: 00시15분",
+          "title": "[🟢진행중/와토/8시간 남음] 🌍라리가🌍데포르티보 (+2.5) vs 바르셀로나 :: 30일 :: 00시15분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875157",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875157/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "15시간 19분 남음"
+          "statusText": "8시간 43분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "football",
           "id": "875156",
-          "title": "[🚥대기/와토/14시간 남음] 🌍EPL🌍선덜랜드 (+0.5) vs 토느넘 :: 29일 :: 23시05분",
+          "title": "[🟢진행중/와토/7시간 남음] 🌍EPL🌍선덜랜드 (+0.5) vs 토트넘 :: 29일 :: 23시05분",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875156",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875156/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "14시간 9분 남음"
+          "statusText": "7시간 33분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "football",
           "id": "875155",
-          "title": "[🚥대기/와토/12시간 남음] 🌍EPL🌍에버튼 (+0.5) vs 리버풀 :: 29일 :: 21시",
+          "title": "[🟢진행중/와토/5시간 남음] 🌍EPL🌍에버튼 (+0.5) vs 리버풀 :: 29일 :: 21시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/875155",
           "watoUrl": "https://ygosu.com/board/pan_ccy/875155/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "12시간 3분 남음"
+          "statusText": "5시간 28분 남음"
         },
         {
           "board": "mitto",
@@ -116,160 +140,75 @@
           "boardName": "미또게",
           "category": "etc",
           "id": "874903",
-          "title": "[🟢진행중/와토/12시간 남음] 🏆멸망전본선🏆 담온게이밍 vs 후엠아이 ::: BO3 11/29 21시",
+          "title": "[🟢진행중/와토/5시간 남음] 🏆멸망전본선🏆 담온게이밍 vs 후엠아이 ::: BO3 11/29 21시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874903",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874903/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "12시간 3분 남음"
+          "statusText": "5시간 28분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "874901",
-          "title": "[🟢진행중/와토/10시간 남음] 🏆멸망전본선🏆 GGEN.G vs 쿼드라킥 ::: BO3 11/29 19시",
+          "title": "[🟢진행중/와토/3시간 남음] 🏆멸망전본선🏆 GGEN.G vs 쿼드라킥 ::: BO3 11/29 19시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874901",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874901/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "10시간 3분 남음"
+          "statusText": "3시간 28분 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "874899",
-          "title": "[🟢진행중/와토/7시간 남음] 🏀여농또또🏀 BNK썸 vs 삼성생명 [130.5]언오버 ::: 11/29 16시",
+          "title": "[🟢진행중/와토/28분 남음] 🏀여농또또🏀 BNK썸 vs 삼성생명 [130.5]언오버 ::: 11/29 16시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874899",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874899/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "7시간 3분 남음"
+          "statusText": "28분 15초 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "874898",
-          "title": "[🟢진행중/와토/7시간 남음] 🏀여농또또🏀 BNK썸 vs 삼성생명 ::: 11/29 16시",
+          "title": "[🟢진행중/와토/28분 남음] 🏀여농또또🏀 BNK썸 vs 삼성생명 ::: 11/29 16시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874898",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874898/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "7시간 3분 남음"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "basketball",
-          "id": "874675",
-          "title": "[🟢진행중/와토/1시간 남음] 🏀NBA🏀 필라델피아(+12.5) vs [H]휴스턴 :: 11/29 10:30",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/874675",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/874675/?s_wato=Y",
-          "tab": "live",
-          "tabName": "진행중",
-          "statusText": "1시간 38분 남음"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "basketball",
-          "id": "874674",
-          "title": "[🟢진행중/와토/1시간 남음] 🏀NBA🏀 인디애나(+2.5) vs [H]시카고 :: 11/29 10:00",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/874674",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/874674/?s_wato=Y",
-          "tab": "live",
-          "tabName": "진행중",
-          "statusText": "1시간 8분 남음"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "basketball",
-          "id": "874673",
-          "title": "[🟢진행중/와토/1시간 남음] 🏀NBA🏀 오클라호마(-11.5) vs [H]밀워키 :: 11/29 10:00",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/874673",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/874673/?s_wato=Y",
-          "tab": "live",
-          "tabName": "진행중",
-          "statusText": "1시간 8분 남음"
+          "statusText": "28분 13초 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "874460",
-          "title": "[🟢진행중/와토/7시간 남음] 🏐여배또또🏐SOOP수퍼스 (+2.5) vs 도로공사 :: 29일 :: 16시",
+          "title": "[🟢진행중/와토/28분 남음] 🏐여배또또🏐SOOP수퍼스 (+2.5) vs 도로공사 :: 29일 :: 16시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874460",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874460/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "7시간 3분 남음"
+          "statusText": "27분 47초 남음"
         },
         {
           "board": "mitto",
           "boardName": "미또게",
           "category": "etc",
           "id": "874459",
-          "title": "[🟢진행중/와토/7시간 남음] 🏐여배또또🏐SOOP수퍼스 (+16.5) vs 도로공사 :: 29일 :: 16시",
+          "title": "[🟢진행중/와토/28분 남음] 🏐여배또또🏐SOOP수퍼스 (+16.5) vs 도로공사 :: 29일 :: 16시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874459",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874459/?s_wato=Y",
           "tab": "live",
           "tabName": "진행중",
-          "statusText": "7시간 3분 남음"
+          "statusText": "27분 46초 남음"
         }
       ],
-      "closed": [
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "basketball",
-          "id": "874672",
-          "title": "[🟢진행중/와토/마감] 🏀NBA🏀 브루클린(+6.5) vs [H]샬럿 :: 11/29 08:00",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/874672",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/874672/?s_wato=Y",
-          "tab": "closed",
-          "tabName": "마감",
-          "statusText": "마감"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "basketball",
-          "id": "874671",
-          "title": "[🟢진행중/와토/마감] 🏀NBA🏀 올랜도(-3.5) vs [H]워싱턴 :: 11/29 07:00",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/874671",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/874671/?s_wato=Y",
-          "tab": "closed",
-          "tabName": "마감",
-          "statusText": "마감"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "football",
-          "id": "873703",
-          "title": "[🟡마감/와토/마감] 🌍라리가🌍레알마드리드 (-2.5) vs 알라베스 :: 29일 :: 05시",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/873703",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/873703/?s_wato=Y",
-          "tab": "closed",
-          "tabName": "마감",
-          "statusText": "마감"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "football",
-          "id": "873702",
-          "title": "[🟡마감/와토/마감] 🌍리그1🌍파리생제르망 (-1.5) vs 로리앙 :: 29일 :: 04시45분",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/873702",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/873702/?s_wato=Y",
-          "tab": "closed",
-          "tabName": "마감",
-          "statusText": "마감"
-        }
-      ],
+      "closed": [],
       "result": [
         {
           "board": "mitto",
@@ -279,6 +218,66 @@
           "title": "[🔴결과/와토/종료] 🏆멸망전본선🏆 다르다 vs 고장난시계 3세트 :::",
           "articleUrl": "https://ygosu.com/board/pan_ccy/874762",
           "watoUrl": "https://ygosu.com/board/pan_ccy/874762/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "basketball",
+          "id": "874675",
+          "title": "[🔴결과/와토/종료] 🏀NBA🏀 필라델피아(+12.5) vs [H]휴스턴 :: 11/29 10:30",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/874675",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/874675/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "basketball",
+          "id": "874674",
+          "title": "[🔴결과/와토/종료] 🏀NBA🏀 인디애나(+2.5) vs [H]시카고 :: 11/29 10:00",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/874674",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/874674/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "basketball",
+          "id": "874673",
+          "title": "[🔴결과/와토/종료] 🏀NBA🏀 오클라호마(-11.5) vs [H]밀워키 :: 11/29 10:00",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/874673",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/874673/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "basketball",
+          "id": "874672",
+          "title": "[🔴결과/와토/종료] 🏀NBA🏀 브루클린(+6.5) vs [H]샬럿 :: 11/29 08:00",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/874672",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/874672/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "basketball",
+          "id": "874671",
+          "title": "[🔴결과/와토/종료] 🏀NBA🏀 올랜도(-3.5) vs [H]워싱턴 :: 11/29 07:00",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/874671",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/874671/?s_wato=Y",
           "tab": "result",
           "tabName": "결과",
           "statusText": "종료"
@@ -411,6 +410,30 @@
           "title": "[🔴결과/와토/종료] 🏀여농또또🏀 BNK썸(+3.5) vs KB스타즈 ::: 11/28 14시",
           "articleUrl": "https://ygosu.com/board/pan_ccy/873830",
           "watoUrl": "https://ygosu.com/board/pan_ccy/873830/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "football",
+          "id": "873703",
+          "title": "[🔴결과/와토/종료] 🌍라리가🌍레알마드리드 (-2.5) vs 알라베스 :: 29일 :: 05시",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/873703",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/873703/?s_wato=Y",
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
+        {
+          "board": "mitto",
+          "boardName": "미또게",
+          "category": "football",
+          "id": "873702",
+          "title": "[🔴결과/와토/종료] 🌍리그1🌍파리생제르망 (-1.5) vs 로리앙 :: 29일 :: 04시45분",
+          "articleUrl": "https://ygosu.com/board/pan_ccy/873702",
+          "watoUrl": "https://ygosu.com/board/pan_ccy/873702/?s_wato=Y",
           "tab": "result",
           "tabName": "결과",
           "statusText": "종료"
@@ -1071,30 +1094,6 @@
           "title": "[와토/종료] 🌠 메프 2세트 🌠 1경기 : 홍구 vs 기석 애티튜드",
           "articleUrl": "https://ygosu.com/board/pan_ccy/872425",
           "watoUrl": "https://ygosu.com/board/pan_ccy/872425/?s_wato=Y",
-          "tab": "result",
-          "tabName": "결과",
-          "statusText": "종료"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "star",
-          "id": "872421",
-          "title": "[와토/종료] 🌠 메프 1세트 🌠 4경기 : 윤철 vs 기석 백룸",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/872421",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/872421/?s_wato=Y",
-          "tab": "result",
-          "tabName": "결과",
-          "statusText": "종료"
-        },
-        {
-          "board": "mitto",
-          "boardName": "미또게",
-          "category": "star",
-          "id": "872420",
-          "title": "[와토/종료] 🌠 메프 1세트 🌠 3경기 : 재욱 vs 영진 옥타",
-          "articleUrl": "https://ygosu.com/board/pan_ccy/872420",
-          "watoUrl": "https://ygosu.com/board/pan_ccy/872420/?s_wato=Y",
           "tab": "result",
           "tabName": "결과",
           "statusText": "종료"
@@ -2033,21 +2032,20 @@
     },
     "soop": {
       "live": [],
-      "closed": [
+      "closed": [],
+      "result": [
         {
           "board": "soop",
           "boardName": "숲게",
           "category": null,
           "id": "2098079",
-          "title": "💎 11.28 철구 24시간방송중 펀딩 2.5 언오바 💎 (5)",
+          "title": "[와토/종료] 💎 11.28 철구 24시간방송중 펀딩 2.5 언오바 💎",
           "articleUrl": "https://ygosu.com/board/soop/2098079",
           "watoUrl": "https://ygosu.com/board/soop/2098079/?s_wato=Y",
-          "tab": "closed",
-          "tabName": "마감",
-          "statusText": "마감"
-        }
-      ],
-      "result": [
+          "tab": "result",
+          "tabName": "결과",
+          "statusText": "종료"
+        },
         {
           "board": "soop",
           "boardName": "숲게",
